@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Face Recognition{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+            <h3>Real-Time Face Recognition</h3>
+        </div>
+
+        <div class="card-body">
+
+            <p>
+                This module uses the trained LBPH Face Recognizer to identify
+                registered people through your webcam in real time.
+            </p>
+
+            <div class="alert alert-info">
+
+                <strong>Instructions:</strong>
+
+                <ul class="mb-0 mt-2">
+                    <li>Ensure your webcam is connected.</li>
+                    <li>Look directly at the camera.</li>
+                    <li>Press <strong>Q</strong> to close the recognition window.</li>
+                </ul>
+
+            </div>
+
+            <form action="{{ url_for('recognize.start_recognition') }}" method="POST">
+
+                <button
+                    type="submit"
+                    class="btn btn-success"
+                >
+                    Start Recognition
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

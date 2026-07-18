@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Recognition Complete{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-success text-white">
+            <h3>Recognition Finished</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="alert alert-success">
+                Face recognition session completed successfully.
+            </div>
+
+            <p>
+                The webcam has been closed and the recognition process has finished.
+            </p>
+
+            <a href="{{ url_for('recognize.recognize_page') }}"
+               class="btn btn-primary">
+                Start Again
+            </a>
+
+            <a href="{{ url_for('home.home') }}"
+               class="btn btn-success">
+                Dashboard
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

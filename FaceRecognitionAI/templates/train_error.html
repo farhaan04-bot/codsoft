@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Training Failed{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-danger text-white">
+            <h3>Training Failed</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="alert alert-danger">
+
+                <strong>Error:</strong>
+
+                <br><br>
+
+                {{ error_message }}
+
+            </div>
+
+            <p>
+                Please verify that:
+            </p>
+
+            <ul>
+                <li>At least one person has been registered.</li>
+                <li>The dataset folder contains valid face images.</li>
+                <li>OpenCV Contrib is installed correctly.</li>
+            </ul>
+
+            <a href="{{ url_for('train.train_page') }}" class="btn btn-warning">
+                Try Again
+            </a>
+
+            <a href="{{ url_for('home.home') }}" class="btn btn-secondary">
+                Dashboard
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

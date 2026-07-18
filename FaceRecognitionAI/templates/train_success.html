@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Training Successful{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-success text-white">
+            <h3>Model Training Successful</h3>
+        </div>
+
+        <div class="card-body">
+
+            <div class="alert alert-success">
+                <strong>Success!</strong> The face recognition model has been trained successfully.
+            </div>
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th>Total Registered People</th>
+                    <td>{{ total_people }}</td>
+                </tr>
+
+                <tr>
+                    <th>Total Images Used</th>
+                    <td>{{ total_images }}</td>
+                </tr>
+
+            </table>
+
+            <p>
+                The following files have been created successfully:
+            </p>
+
+            <ul>
+                <li><strong>trainer.yml</strong> - Trained LBPH model</li>
+                <li><strong>labels.json</strong> - Person label mapping</li>
+            </ul>
+
+            <a href="{{ url_for('train.train_page') }}" class="btn btn-primary">
+                Train Again
+            </a>
+
+            <a href="{{ url_for('home.home') }}" class="btn btn-success">
+                Dashboard
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="text-center">
+
+    <h1 class="display-5 fw-bold">
+
+        AI Face Detection & Recognition
+
+    </h1>
+
+    <p class="lead mt-3">
+
+        Flask + OpenCV + Computer Vision
+
+    </p>
+
+</div>
+
+<div class="row mt-5">
+
+    <div class="col-md-6 col-lg-3 mb-4">
+
+        <div class="card feature-card">
+
+            <div class="card-body text-center">
+
+                <h3>📷</h3>
+
+                <h5>Detect Face</h5>
+
+                <a href="/detect"
+                   class="btn btn-primary mt-3">
+
+                    Open
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-6 col-lg-3 mb-4">
+
+        <div class="card feature-card">
+
+            <div class="card-body text-center">
+
+                <h3>👤</h3>
+
+                <h5>Register Face</h5>
+
+                <a href="/register"
+                   class="btn btn-success mt-3">
+
+                    Open
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-6 col-lg-3 mb-4">
+
+        <div class="card feature-card">
+
+            <div class="card-body text-center">
+
+                <h3>🧠</h3>
+
+                <h5>Train Model</h5>
+
+                <a href="/train"
+                   class="btn btn-warning mt-3">
+
+                    Open
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-6 col-lg-3 mb-4">
+
+        <div class="card feature-card">
+
+            <div class="card-body text-center">
+
+                <h3>😊</h3>
+
+                <h5>Recognize Face</h5>
+
+                <a href="/recognize"
+                   class="btn btn-danger mt-3">
+
+                    Open
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

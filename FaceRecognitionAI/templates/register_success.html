@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Registration Successful{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow-sm">
+
+        <div class="card-header bg-success text-white">
+            <h3>Registration Successful</h3>
+        </div>
+
+        <div class="card-body">
+
+            <p><strong>Person Name:</strong> {{ person_name }}</p>
+
+            <p><strong>Images Captured:</strong> {{ total_images }}</p>
+
+            <div class="mt-4">
+
+                <a href="/register" class="btn btn-primary">
+                    Register Another Person
+                </a>
+
+                <a href="/train" class="btn btn-success">
+                    Train Model
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
