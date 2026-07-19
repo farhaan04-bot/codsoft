@@ -1,1 +1,1 @@
-console.log("CineMatch AI Loaded");
+console.log("Movie Recommendation System Loaded");
