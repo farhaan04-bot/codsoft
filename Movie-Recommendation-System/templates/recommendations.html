@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<section class="results">
+
+<h1>Recommendations for</h1>
+
+<h2>{{ movie }}</h2>
+
+{% if not found %}
+
+<p>Movie not found.</p>
+
+{% else %}
+
+<div class="movie-grid">
+
+{% for movie in recommendations %}
+
+<div class="movie-card">
+
+<h3>{{ movie.title }}</h3>
+
+<p>⭐ Rating : {{ movie.rating }}</p>
+
+<p>📅 {{ movie.year }}</p>
+
+<p>🔥 {{ movie.match }}% Match</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endif %}
+
+</section>
+
+{% endblock %}

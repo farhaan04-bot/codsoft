@@ -1,0 +1,89 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>🎬 Discover Your Next Favorite Movie</h1>
+
+<p>
+Find personalized movie recommendations powered by Machine Learning.
+</p>
+
+<form action="/recommend" method="POST">
+
+<input
+type="text"
+name="movie"
+placeholder="Search for a movie..."
+required>
+
+<button type="submit">
+
+Recommend
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<section class="popular">
+
+<h2>🔥 Popular Searches</h2>
+
+<div class="movie-tags">
+
+<span>Batman Begins</span>
+
+<span>Interstellar</span>
+
+<span>Inception</span>
+
+<span>Titanic</span>
+
+<span>Avatar</span>
+
+<span>Avengers</span>
+
+<span>The Dark Knight</span>
+
+<span>Iron Man</span>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="card">
+
+<h2>25K+</h2>
+
+<p>Movies</p>
+
+</div>
+
+<div class="card">
+
+<h2>95%</h2>
+
+<p>Recommendation Accuracy</p>
+
+</div>
+
+<div class="card">
+
+<h2>24/7</h2>
+
+<p>Available</p>
+
+</div>
+
+</section>
+
+{% endblock %}

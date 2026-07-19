@@ -1,0 +1,12 @@
+{% extends 'layout.html' %}
+{% block content %}
+<article class="details-card">
+  <h2>{{ movie.title }}</h2>
+  <p><strong>Genre:</strong> {{ movie.genres|join(', ') }}</p>
+  <p><strong>Overview:</strong> {{ movie.overview }}</p>
+  <p><strong>Rating:</strong> {{ movie.vote_average }}</p>
+  <p><strong>Release Date:</strong> {{ movie.release_date }}</p>
+  <p><strong>Popularity:</strong> {{ movie.popularity }}</p>
+</article>
+<a href="{{ url_for('index') }}">Back to home</a>
+{% endblock %}
